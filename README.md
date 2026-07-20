@@ -1,1 +1,12 @@
-this is optimized-ads.
+opti-ads
+========
+
+ads mind
+
+>>>>>>> a07a44b52b3d3d9897772e284a3b17335fef2d74
+>>>>>>>
+>>>>>>
+>>>>>
+>>>>
+>>>
+>>
